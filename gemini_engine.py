@@ -1,5 +1,4 @@
 import google.generativeai as clanker
-import os
 
 class GeminiClient:
     def __init__(self,api_key, model_name="gemini-3-flash-preview"):
